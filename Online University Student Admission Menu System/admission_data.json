@@ -1,0 +1,121 @@
+{
+    "students": [
+        {
+            "user_id": "USR1",
+            "username": "Stella Gwamaka",
+            "student_id": "STU1001",
+            "age": "24",
+            "nationality": "Tanzanian",
+            "course": "Cybersecurity",
+            "admission_status": "Approved",
+            "fee_status": "Paid"
+        },
+        {
+            "user_id": "USR2",
+            "username": "Collins Swai",
+            "student_id": "STU1002",
+            "age": "23",
+            "nationality": "Tanzania",
+            "course": "Cybersecurity",
+            "admission_status": "Approved",
+            "fee_status": "Paid"
+        }
+    ],
+    "applications": [
+        {
+            "application_id": "APP1001",
+            "student_id": "STU1001",
+            "course": "Cybersecurity",
+            "status": "Approved",
+            "submission_date": "2026-01-25 05:23:31"
+        },
+        {
+            "application_id": "APP1002",
+            "student_id": "STU1001",
+            "course": "Cybersecurity",
+            "status": "Approved",
+            "submission_date": "2026-02-01 05:13:42"
+        },
+        {
+            "application_id": "APP1003",
+            "student_id": "STU1002",
+            "course": "Cybersecurity",
+            "status": "Approved",
+            "submission_date": "2026-02-01 06:34:41"
+        }
+    ],
+    "enrollments": [
+        {
+            "enrollment_id": "ENR5001",
+            "student_id": "STU1001",
+            "course": "Cybersecurity",
+            "enrollment_date": "2026-01-25",
+            "admission_status": "Approved"
+        },
+        {
+            "enrollment_id": "ENR5002",
+            "student_id": "STU1001",
+            "course": "Cybersecurity",
+            "enrollment_date": "2026-02-01",
+            "admission_status": "Approved"
+        },
+        {
+            "enrollment_id": "ENR5003",
+            "student_id": "STU1001",
+            "course": "Cybersecurity",
+            "enrollment_date": "2026-02-01",
+            "admission_status": "Approved"
+        },
+        {
+            "enrollment_id": "ENR5004",
+            "student_id": "STU1002",
+            "course": "Cybersecurity",
+            "enrollment_date": "2026-02-01",
+            "admission_status": "Approved"
+        },
+        {
+            "enrollment_id": "ENR5005",
+            "student_id": "STU1002",
+            "course": "Cybersecurity",
+            "enrollment_date": "2026-02-01",
+            "admission_status": "Approved"
+        },
+        {
+            "enrollment_id": "ENR5006",
+            "student_id": "STU1002",
+            "course": "Cybersecurity",
+            "enrollment_date": "2026-02-01",
+            "admission_status": "Approved"
+        },
+        {
+            "enrollment_id": "ENR5007",
+            "student_id": "STU1001",
+            "course": "Cybersecurity",
+            "enrollment_date": "2026-02-01",
+            "admission_status": "Approved"
+        }
+    ],
+    "payments": [
+        {
+            "payment_id": "PAY2001",
+            "student_id": "STU1001",
+            "amount": 7000.0,
+            "payment_status": "Confirmed",
+            "payment_date": "2026-01-25 05:24:10"
+        },
+        {
+            "payment_id": "PAY2002",
+            "student_id": "STU1001",
+            "amount": 65000.0,
+            "payment_status": "Confirmed",
+            "payment_date": "2026-02-01 05:14:05"
+        },
+        {
+            "payment_id": "PAY2003",
+            "student_id": "STU1002",
+            "amount": 6500.0,
+            "payment_status": "Confirmed",
+            "payment_date": "2026-02-01 06:35:01"
+        }
+    ]
+}
